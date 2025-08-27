@@ -2,9 +2,10 @@ trigger:
   - main
 
 pool:
-  vmImage: 'Azure Pipelines'
+  name: Azure Pipelines
 
 stages:
+
 - stage: Build
   displayName: 'Build Stage'
   jobs:
